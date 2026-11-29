@@ -1,73 +1,21 @@
 <div align="center">
 
-<img src="assets/city.svg" width="100%" alt="Animated cyberpunk pixel city: HsiaoJ0629, Full Stack Netrunner, Brisbane AU" />
+<a href="https://ahdevstudio.com"><img src="assets/header.svg" width="100%" alt="Arthur Hsiao, full stack developer at AH Dev Studio, Brisbane AU" /></a>
 
-<img src="assets/character.svg" width="100%" alt="Netrunner profile: Arthur (HsiaoJ0629), Lv. 6 Full Stack Netrunner from Brisbane, AU" />
+<a href="https://ahdevstudio.com"><img src="assets/hero.gif" width="100%" alt="AH Dev Studio hero: an ASCII cover pulled into the centre, revealing an ink painting of a cyber samurai" /></a>
 
 <p>
-  <img src="https://img.shields.io/badge/CLASS-Full_Stack_Netrunner-c98a00?style=for-the-badge&logo=codeproject&logoColor=white&labelColor=1a1206" />
-  <img src="https://img.shields.io/badge/DISTRICT-Brisbane_AU-e0a526?style=for-the-badge&logo=openstreetmap&logoColor=white&labelColor=1a1206" />
-  <img src="https://img.shields.io/badge/LV.-6_Years_Exp-ffe680?style=for-the-badge&logo=reactivex&logoColor=white&labelColor=1a1206" />
+  <a href="https://ahdevstudio.com"><img src="https://img.shields.io/badge/%5B_studio_%5D-ahdevstudio.com-2F5D62?style=flat-square&labelColor=2A2420" /></a>
+  <img src="https://img.shields.io/badge/%5B_based_%5D-Brisbane,_AU-2F5D62?style=flat-square&labelColor=2A2420" />
+  <img src="https://img.shields.io/badge/%5B_experience_%5D-6_years-2F5D62?style=flat-square&labelColor=2A2420" />
 </p>
 
-
-
 </div>
 
-<img src="assets/divider.svg" width="100%" />
+<img src="assets/stack.svg" width="100%" alt="What I build with. Backend: Java 17+, Spring Boot, for enterprise services, REST APIs and fintech systems. Frontend: Angular (v2 to 20), TypeScript, SCSS, for SPAs and legacy-to-modern migrations. Security: MFA (OTP / TOTP), for financial security standards and AU compliance. Documents: AWS Textract OCR, for document automation pipelines. Workflow: Claude Code, CI/CD, for AI-assisted development and automation." />
 
-## ⚡ CYBERWARE LOADOUT
+<img src="assets/work.svg" width="100%" alt="Results. Loan origination systems, architect and maintain: 1,000+ applications a month. MFA across financial systems, OTP / TOTP rollout: Australian compliance achieved. AWS Textract OCR workflows, document automation: 70% less manual entry, 20+ hours saved a month. Claude Code knowledge base, developer onboarding: new developers ramp up 50% faster." />
 
-| Slot | Implant | Stats |
-| :--- | :--- | :--- |
-| 🔫 **Weapon** | **Java 17+ & Spring Boot** | `STR +99` · Enterprise server-side, RESTful APIs, fintech systems |
-| 🧥 **Armor** | **Angular (v2 → 20) + TypeScript + SCSS** | `DEX +92` · SPA builds and legacy-to-modern migrations |
-| 🛡️ **ICE** | **MFA (OTP / TOTP)** | `LUK +90` · Financial security standards & AU compliance |
-| 👁️ **Optics** | **AWS Textract OCR** | `INT +99` · Document automation pipelines |
-| 🧠 **Neural Chip** | **Claude Code Workflows & CI/CD** | `INT +10` · AI-assisted dev & automation |
-| 🤖 **Drone** | [**Guaiwu**](https://github.com/HsiaoJ0629) | Offline digital pet desktop app: Tauri, Angular 20, PixiJS, SQLite, Ollama, ComfyUI |
+<a href="https://github.com/HsiaoJ0629/home_page_playground"><img src="assets/now.svg" width="100%" alt="In progress. Landing Page Playground: a lab for designing and comparing home pages in plain HTML, CSS and vanilla JS, including ASCII and 3D experiments. AH Dev Studio (ahdevstudio.com): guides, tools and projects in English, Traditional and Simplified Chinese." /></a>
 
-<img src="assets/divider.svg" width="100%" />
-
-## 💾 SKILL TREE
-
-<table>
-<tr><th>Program</th><th>Lv.</th><th>Effect</th></tr>
-<tr><td>⚔️ <b>Backend Architecture</b></td><td><code>MAXED</code></td><td>Designs and maintains high-volume Java / Spring Boot services</td></tr>
-<tr><td>✨ <b>Frontend Craft</b></td><td><code>29/30</code></td><td>Builds and migrates Angular SPAs across every major version</td></tr>
-<tr><td>🔍 <b>Root-Cause Analysis</b></td><td><code>MAXED</code></td><td>Owns production incidents end to end. Bugs take 300% damage</td></tr>
-<tr><td>🤖 <b>Automation &amp; AI</b></td><td><code>MAXED</code></td><td>Deploys OCR and Claude Code daemons to do the grinding</td></tr>
-<tr><td>🛡️ <b>Security &amp; Compliance</b></td><td><code>29/30</code></td><td>Uploads MFA firewall to all crew members</td></tr>
-<tr><td>📚 <b>Developer Experience</b></td><td><code>MAXED</code></td><td>Crew buff: onboarding docs and coding standards for the whole team</td></tr>
-</table>
-
-<img src="assets/divider.svg" width="100%" />
-
-## 📡 GIG LOG
-
-> **Completed** `4 / 4`
-
-| Gig | Payout |
-| :--- | :--- |
-| ✅ **Fintech Scaler**: Architect and maintain loan origination systems | 🏆 1,000+ applications processed monthly |
-| ✅ **Security Sentinel**: Roll out OTP / TOTP MFA across financial systems | 🛡️ Australian compliance achieved |
-| ✅ **Automation Alchemist**: Build AWS Textract OCR workflows | 💰 −70% manual data entry · 20+ hrs saved / month |
-| ✅ **DevExp Enhancer**: Create a Claude Code onboarding knowledge base | ⚡ New dev ramp-up 50% faster |
-
-> **In progress** `1`
-
-| Gig | Status |
-| :--- | :--- |
-| 🔄 **Raise a Guaiwu**: Ship an offline AI pet to the desktop | `██████░░░░` Side gig active |
-
-<img src="assets/divider.svg" width="100%" />
-
-<div align="center">
-
-## 📟 COMMLINK
-
-[![Ping](https://img.shields.io/badge/PING-arthur.hsiao0629@gmail.com-c8c8c8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1206)](mailto:arthur.hsiao0629@gmail.com)
-
-*Crew invites welcome. Open a secure channel to connect.* 🌃
-
-</div>
+<a href="mailto:arthurh@ahdevstudio.com"><img src="assets/contact.svg" width="100%" alt="Contact: say hello at arthurh@ahdevstudio.com, or visit ahdevstudio.com." /></a>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 396" width="900" height="396" role="img" aria-label="What I build with: Backend — Java 17+, Spring Boot — Enterprise services, REST APIs, fintech systems; Frontend — Angular (v2 → 20), TypeScript, SCSS — SPAs and legacy-to-modern migrations; Security — MFA (OTP / TOTP) — Financial security standards, AU compliance; Documents — AWS Textract OCR — Document automation pipelines; Workflow — Claude Code, CI/CD — AI-assisted development and automation">
+  <defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle class="dot" cx="12" cy="12" r="1.2"/></pattern></defs>
+
+  <style>
+    .page { fill: #E8E5E1; } .dot { fill: rgba(47, 93, 98, .22); }
+    .panel { fill: #D6D1CA; } .well { fill: #CBC5BD; } .line { stroke: #BFB8AE; }
+    .text { fill: #2A2420; } .muted { fill: #574C44; } .accent { fill: #2F5D62; }
+    .mono { font-family: ui-monospace, "SF Mono", Consolas, Menlo, monospace; }
+    .sans { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    .display { font-family: "Bricolage Grotesque", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    @media (prefers-color-scheme: dark) {
+      .page { fill: #1C1916; } .dot { fill: rgba(143, 193, 197, .2); }
+      .panel { fill: #26221E; } .well { fill: #1C1916; } .line { stroke: #3A342E; }
+      .text { fill: #F4F2F1; } .muted { fill: #B5A99D; } .accent { fill: #8FC1C5; }
+    }
+  </style>
+  <rect class="page" width="900" height="396" rx="2"/><rect width="900" height="396" rx="2" fill="url(#dots)"/>
+  <text class="mono accent" x="24" y="40" font-size="14" letter-spacing="1">[ 01 / STACK ]</text>
+  <text class="display text" x="24" y="80" font-size="30" font-weight="700" letter-spacing="-.5">What I build with</text>
+  <rect class="panel line" x="24.5" y="108.5" width="851" height="263" rx="2" stroke-width="1"/>
+  <rect class="well" x="25" y="109" width="850" height="43"/>
+  <text class="mono muted" x="48" y="136" font-size="12" letter-spacing="1">AREA</text>
+  <text class="mono muted" x="170" y="136" font-size="12" letter-spacing="1">TOOLS</text>
+  <text class="mono muted" x="480" y="136" font-size="12" letter-spacing="1">USED FOR</text>
+  <line class="line" x1="24" x2="876" y1="152.5" y2="152.5"/>
+  <text class="sans text" x="48" y="180" font-size="15" font-weight="600">Backend</text>
+  <text class="sans muted" x="170" y="180" font-size="15">Java 17+, Spring Boot</text>
+  <text class="sans muted" x="480" y="180" font-size="15">Enterprise services, REST APIs, fintech systems</text>
+  <line class="line" x1="24" x2="876" y1="196.5" y2="196.5"/>
+  <text class="sans text" x="48" y="224" font-size="15" font-weight="600">Frontend</text>
+  <text class="sans muted" x="170" y="224" font-size="15">Angular (v2 → 20), TypeScript, SCSS</text>
+  <text class="sans muted" x="480" y="224" font-size="15">SPAs and legacy-to-modern migrations</text>
+  <line class="line" x1="24" x2="876" y1="240.5" y2="240.5"/>
+  <text class="sans text" x="48" y="268" font-size="15" font-weight="600">Security</text>
+  <text class="sans muted" x="170" y="268" font-size="15">MFA (OTP / TOTP)</text>
+  <text class="sans muted" x="480" y="268" font-size="15">Financial security standards, AU compliance</text>
+  <line class="line" x1="24" x2="876" y1="284.5" y2="284.5"/>
+  <text class="sans text" x="48" y="312" font-size="15" font-weight="600">Documents</text>
+  <text class="sans muted" x="170" y="312" font-size="15">AWS Textract OCR</text>
+  <text class="sans muted" x="480" y="312" font-size="15">Document automation pipelines</text>
+  <line class="line" x1="24" x2="876" y1="328.5" y2="328.5"/>
+  <text class="sans text" x="48" y="356" font-size="15" font-weight="600">Workflow</text>
+  <text class="sans muted" x="170" y="356" font-size="15">Claude Code, CI/CD</text>
+  <text class="sans muted" x="480" y="356" font-size="15">AI-assisted development and automation</text>
+  <g class="mono muted" font-size="12"><text x="20" y="112">+</text><text x="872" y="112">+</text><text x="20" y="376">+</text><text x="872" y="376">+</text></g>
+</svg>
