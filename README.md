@@ -16,6 +16,4 @@
 
 <img src="assets/work.svg" width="100%" alt="Results. Loan origination systems, architect and maintain: 1,000+ applications a month. MFA across financial systems, OTP / TOTP rollout: Australian compliance achieved. AWS Textract OCR workflows, document automation: 70% less manual entry, 20+ hours saved a month. Claude Code knowledge base, developer onboarding: new developers ramp up 50% faster." />
 
-<a href="https://github.com/HsiaoJ0629/home_page_playground"><img src="assets/now.svg" width="100%" alt="In progress. Landing Page Playground: a lab for designing and comparing home pages in plain HTML, CSS and vanilla JS, including ASCII and 3D experiments. AH Dev Studio (ahdevstudio.com): guides, tools and projects in English, Traditional and Simplified Chinese." /></a>
-
 <a href="mailto:arthurh@ahdevstudio.com"><img src="assets/contact.svg" width="100%" alt="Contact: say hello at arthurh@ahdevstudio.com, or visit ahdevstudio.com." /></a>
